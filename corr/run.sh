@@ -75,8 +75,9 @@ echo madvise | tee /sys/kernel/mm/transparent_hugepage/enabled
 (
 	cd $LINUX_DIR
 
-	make --silent -C $ksft_dir/../damon run_tests | tee $LOG
-	make --silent -C $ksft_dir/ run_tests | tee -a $LOG
+	setsid make --silent -C $ksft_dir/../damon run_tests < /dev/null | \
+		tee $LOG
+	setsid make --silent -C $ksft_dir/ run_tests < /dev/null | tee -a $LOG
 
 	echo "# kselftest dir '$ksft_abs_path' is in dirty state."
 	echo "# the log is at '$LOG'."
