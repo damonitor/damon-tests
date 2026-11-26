@@ -37,8 +37,8 @@ def main():
                         results.append([test_date, kernel_tree, kernel_version, result])
     results.sort(key=lambda x: x[0])
     for test_date, kernel_tree, kernel_version, result in results:
-        print('%s %s %s (%s)' %
-              (result, test_date, kernel_tree, kernel_version))
+        print('%s %s (%s) %s' %
+              (test_date, kernel_tree, kernel_version, result))
 
 if __name__ == '__main__':
     main()
