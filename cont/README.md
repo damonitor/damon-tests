@@ -64,7 +64,9 @@ Manual Test Run
 ===============
 
 For debugging and developments, users may need to trigger the tests for
-specific trees, even if the tree is not updated.  In the case, remove
-`.hci_tasks` file, update `_run.sh` to track only the trees to run additional
-test for, and run `run_uncond_single_run.sh`.  Once the manual test is done and
-normal CI need to run again, restore `_run.sh` and execute `run.sh` again.
+specific trees, even if the tree is not updated.  In the case, use
+`_remote_setup_run_corr.sh` with its inputs.  For example:
+
+    _remote_setup_run_corr.sh ./linux stable-rc \
+            https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux-stable-rc.git \
+            linux-7.3.y
