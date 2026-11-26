@@ -55,7 +55,7 @@ fi
 		https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm mm-unstable \
 	--tree_to_track akpm.korg.mm \
 		https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm mm-new \
-	--tree_to_track sj.korg \
+	--tree_to_track sj \
 		https://git.kernel.org/pub/scm/linux/kernel/git/sj/linux damon/next \
 	--cmds "$bindir/_for_tree_updates.sh" \
 	--delay 3600 $uncond_single_run
