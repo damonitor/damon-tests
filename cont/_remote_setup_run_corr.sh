@@ -2,9 +2,9 @@
 
 set -e
 
-if [ $# -ne 4 ]
+if [ $# -ne 4 ] && [ $# -ne 5 ]
 then
-	echo "Usage: $0 <linux repo> <linux remote> <linux url> <linux branch>"
+	echo "Usage: $0 <linux repo> <linux remote> <linux url> <linux branch> [linux commit]"
 	exit 1
 fi
 
@@ -14,7 +14,12 @@ linux_remote=$2
 linux_url=$3
 linux_branch=$4
 
-linux_commit=$(git -C "$linux_repo" rev-parse "$linux_remote/$linux_branch")
+if [ $# -eq 4 ]
+then
+	linux_commit=$(git -C "$linux_repo" rev-parse "$linux_remote/$linux_branch")
+else
+	linux_commit=$5
+fi
 
 bindir=$(dirname "$0")
 logs_dir="logs/$(date +%Y-%m-%d)/$linux_remote-$linux_branch/$(date +%Y-%m-%d-%H-%M)"
