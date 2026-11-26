@@ -49,11 +49,11 @@ fi
 	--tree_to_track linus \
 		https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git \
 		master \
-	--tree_to_track akpm.korg.mm \
+	--tree_to_track mm.akpm \
 		https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm mm-stable \
-	--tree_to_track akpm.korg.mm \
+	--tree_to_track mm.akpm \
 		https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm mm-unstable \
-	--tree_to_track akpm.korg.mm \
+	--tree_to_track mm.akpm \
 		https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm mm-new \
 	--tree_to_track sj \
 		https://git.kernel.org/pub/scm/linux/kernel/git/sj/linux damon/next \
