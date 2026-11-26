@@ -70,3 +70,6 @@ specific trees, even if the tree is not updated.  In the case, use
     _remote_setup_run_corr.sh ./linux stable-rc \
             https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux-stable-rc.git \
             linux-7.3.y
+
+Note that the script can also run for a specific commit.  The commit can be
+passed as the fifth argument.
