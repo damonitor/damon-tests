@@ -28,29 +28,29 @@ then
 fi
 
 "$lazybox_dir/humble_ci/hci.py" --repo ./linux \
+	--tree_to_track linus \
+		https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git \
+		master \
 	--tree_to_track stable-rc \
 		https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux-stable-rc.git \
-		linux-5.15.y \
-	--tree_to_track stable-rc \
-		https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux-stable-rc.git \
-		linux-6.1.y \
-	--tree_to_track stable-rc \
-		https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux-stable-rc.git \
-		linux-6.6.y \
-	--tree_to_track stable-rc \
-		https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux-stable-rc.git \
-		linux-6.12.y \
-	--tree_to_track stable-rc \
-		https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux-stable-rc.git \
-		linux-6.18.y \
+		linux-7.3.y \
 	--tree_to_track stable-rc \
 		https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux-stable-rc.git \
 		linux-7.2.y \
 	--tree_to_track stable-rc \
 		https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux-stable-rc.git \
-		linux-7.3.y \
-	--tree_to_track linus \
-		https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git \
-		master \
+		linux-6.18.y \
+	--tree_to_track stable-rc \
+		https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux-stable-rc.git \
+		linux-6.12.y \
+	--tree_to_track stable-rc \
+		https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux-stable-rc.git \
+		linux-6.6.y \
+	--tree_to_track stable-rc \
+		https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux-stable-rc.git \
+		linux-6.1.y \
+	--tree_to_track stable-rc \
+		https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux-stable-rc.git \
+		linux-5.15.y \
 	--cmds "$bindir/_for_tree_updates.sh" \
 	--delay 3600 $uncond_single_run
