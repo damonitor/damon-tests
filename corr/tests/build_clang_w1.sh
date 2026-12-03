@@ -42,6 +42,11 @@ linux_root=$(realpath "${bindir}/../../../../")
 cd $linux_root
 
 make "O=${out_dir}" allyesconfig
+
+# Rust build fails in some setups and kernel versions; disable.
+sed -i '/CONFIG_RUST=y/d' "${out_dir}/.config"
+make "O=${out_dir}" olddefconfig
+
 COMPILER_INSTALL_PATH=$HOME/0day COMPILER=clang-23 \
 	make.cross "O=${out_dir}" olddefconfig
 COMPILER_INSTALL_PATH=$HOME/0day COMPILER=clang-23 \
