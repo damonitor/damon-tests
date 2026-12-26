@@ -50,5 +50,5 @@ make "O=${out_dir}" olddefconfig
 COMPILER_INSTALL_PATH=$HOME/0day COMPILER=clang-23 \
 	make.cross "O=${out_dir}" olddefconfig
 COMPILER_INSTALL_PATH=$HOME/0day COMPILER=clang-23 \
-	make.cross "O=${out_dir}" W=1 mm/damon/
+	make.cross "O=${out_dir}" W=1 mm/damon/ samples/damon/
 exit $?
