@@ -46,5 +46,6 @@ export COMPILER_INSTALL_PATH=$HOME/0day
 export COMPILER=gcc-15.2.0
 
 make.cross "O=${out_dir}" ARCH=m68k olddefconfig
-make.cross "O=${out_dir}" ARCH=m68k W=1 SHELL=/bin/bash mm/damon/
+make.cross "O=${out_dir}" ARCH=m68k W=1 SHELL=/bin/bash \
+	mm/damon/ samples/damon/
 exit $?
