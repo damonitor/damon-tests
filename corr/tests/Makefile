@@ -24,5 +24,6 @@ TEST_PROGS += build_i386_highpte.sh
 TEST_PROGS += build_nomemcg.sh
 TEST_PROGS += build_i386_phys_addr_t_64bit.sh
 TEST_PROGS += build_clang_w1.sh
+TEST_PROGS += build_uml_x86_64_w1.sh
 
 include ../lib.mk
