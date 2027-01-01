@@ -14,7 +14,7 @@ linux_root=$(realpath "$bindir/../../../../")
 cd "$linux_root"
 
 make "O=${out_dir}" allnoconfig
-cat "${bindir}/damon_config" >> "${out_dir}/.config"
+"${bindir}/enable_damon_config.sh" "./" "$out_dir"
 echo "CONFIG_CGROUPS=y" >> "${out_dir}/.config"
 
 make "O=${out_dir}" olddefconfig

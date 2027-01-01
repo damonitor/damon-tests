@@ -42,7 +42,7 @@ linux_root=$(realpath "${bindir}/../../../../")
 cd $linux_root
 make "O=${out_dir}" ARCH=m68k allnoconfig
 echo 'CONFIG_MODULES=y' >> "${out_dir}/.config"
-cat "${bindir}/damon_config" >> "$out_dir/.config"
+"${bindir}/enable_damon_config.sh" "./" "$out_dir"
 
 export COMPILER_INSTALL_PATH=$HOME/0day
 export COMPILER=gcc-8.1.0

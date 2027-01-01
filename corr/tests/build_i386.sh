@@ -13,7 +13,7 @@ mkdir -p $out_dir
 linux_root=$(realpath "${bindir}/../../../../")
 cd $linux_root
 make "O=${out_dir}" ARCH=i386 allnoconfig
-cat "${bindir}/damon_config" >> "${out_dir}/.config"
+"${bindir}/enable_damon_config.sh "./" "$out_dir"
 
 make "O=${out_dir}" ARCH=i386 olddefconfig
 make "O=${out_dir}" ARCH=i386 -j$(nproc)

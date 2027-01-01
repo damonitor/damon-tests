@@ -40,7 +40,7 @@ mkdir -p $out_dir
 linux_root=$(realpath "${bindir}/../../../../")
 cd $linux_root
 make "O=${out_dir}" ARCH=arm64 allnoconfig
-cat "${bindir}/damon_config" >> "${out_dir}/.config"
+"${bindir}/enable_damon_config.sh "./" "$out_dir"
 
 export COMPILER_INSTALL_PATH=$HOME/0day
 export COMPILER=gcc-9.3.0
